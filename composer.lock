@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0a63a743569f798d85eb42e46e23ec25",
+    "content-hash": "29708e034fbe872b0983de5060422f40",
     "packages": [
         {
             "name": "alchemy/binary-driver",
